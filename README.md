@@ -32,4 +32,4 @@ The dashboard consists of 7 highly interactive views tailored for deep-dive orga
 
 ## 📫 Contact
 **Omar Mahmoud**  
-[LinkedIn](https://www.linkedin.com/in/omarmahmoudkamel/) | [Portfolio](https://omarmahmoud-prtofolio.netlify.app/)
+[LinkedIn](https://www.linkedin.com/in/omarmahmoudkamel/) | [Portfolio](https://omarmahmoud2006.netlify.app/)
